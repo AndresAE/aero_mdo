@@ -6,8 +6,8 @@ def main():
         command = sys.argv[1]
         plane = sys.argv[2]
     else:
-        command = ''
-        plane = ''
+        command = 'report'
+        plane = 'example'
 
     if command == 'report':
         aero_report(plane)
